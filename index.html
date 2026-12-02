@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smob Gaming</title>
+  <meta name="description" content="Smob Gaming : des jeux mobiles faits avec soin, en français.">
+  <style>
+    :root { --fond: #f7f4ee; --texte: #24201a; --doux: #6b6358; --carte: #ffffff; --accent: #b5651d; --bord: #e6dfd3; }
+    @media (prefers-color-scheme: dark) { :root { --fond: #15130f; --texte: #f1ebe0; --doux: #b3a998; --carte: #221f19; --accent: #e89a4f; --bord: #3a352c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--fond); color: var(--texte); line-height: 1.55; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 16px 56px; }
+    h1 { font-size: clamp(28px, 6vw, 40px); margin: 0 0 6px; }
+    .intro { color: var(--doux); margin: 0 0 32px; }
+    .jeu { display: grid; grid-template-columns: 88px 1fr; gap: 18px; align-items: center; background: var(--carte); border: 1px solid var(--bord); border-radius: 18px; padding: 18px; margin-bottom: 16px; }
+    .jeu img { width: 88px; height: 88px; border-radius: 20px; }
+    .jeu h2 { margin: 0 0 4px; font-size: 20px; }
+    .jeu p { margin: 0 0 8px; color: var(--doux); }
+    .liens a { color: var(--accent); margin-right: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-block; }
+    .liens a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; color: var(--doux); font-size: 14px; }
+    footer a { color: var(--accent); }
+    @media (max-width: 420px) { .jeu { grid-template-columns: 64px 1fr; } .jeu img { width: 64px; height: 64px; border-radius: 15px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Smob Gaming</h1>
+    <p class="intro">Des jeux mobiles faits avec soin, en français, à jouer partout.</p>
+
+    <section class="jeu">
+      <img src="icones/melopop.png" alt="" width="88" height="88">
+      <div>
+        <h2>Mélo Pop</h2>
+        <p>Aligne les notes de couleur et compose ta mélodie : 60 niveaux de match-3 musical.</p>
+        <div class="liens"><a href="https://smob-fr.github.io/jeux/melopop/">Jouer en ligne</a><a href="https://smob-fr.github.io/jeux/melopop/privacy.html">Confidentialité</a></div>
+      </div>
+    </section>
+
+    <section class="jeu">
+      <img src="icones/ca-roule.png" alt="" width="88" height="88">
+      <div>
+        <h2>Ça Roule</h2>
+        <p>Le casse-tête du parking : libère ta voiture en 75 niveaux, 50 énigmes et un défi chaque jour.</p>
+        <div class="liens"><a href="https://smob-fr.github.io/jeux/ca-roule/">Jouer en ligne</a><a href="https://smob-fr.github.io/jeux/ca-roule/privacy.html">Confidentialité</a></div>
+      </div>
+    </section>
+
+    <section class="jeu">
+      <img src="icones/max.png" alt="" width="88" height="88">
+      <div>
+        <h2>Max et l'Œil de Jade</h2>
+        <p>Saute, frappe et déjoue les pièges du professeur Archibald : 100 niveaux d'aventure !</p>
+        <div class="liens"><a href="https://smob-fr.github.io/jeux/max/">Jouer en ligne</a><a href="https://smob-fr.github.io/jeux/max/privacy.html">Confidentialité</a></div>
+      </div>
+    </section>
+
+    <footer>
+      Smob Gaming — Sébastien Baury, France. Contact : <a href="mailto:seb.baury@gmail.com">seb.baury@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
